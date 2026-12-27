@@ -1,4 +1,17 @@
-﻿
+﻿<!-- project-profile-20261227 -->
+# Git & GitHub Final Project
+
+**A small Bash exercise in repository workflow.**
+
+Coursework for the IBM Git/GitHub learning project, including a simple-interest command-line calculation script and contribution/community documentation. Its purpose is practicing repository organization and collaboration, not offering financial advice.
+
+[Shell exercise](simple-interest.sh) · [Submission materials](docs/) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
+
+Existing upstream and contributor attribution is preserved below.
+
+---
+
+
 
 ## CODE_OF_CONDUCT.md
 
