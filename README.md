@@ -327,4 +327,6 @@ echo $s
    See the License for the specific language governing permissions and
    limitations under the License.
 
+## Repository context
 
+This learning repository preserves its original course community and contribution materials. Review the existing code of conduct and contribution requirements before making changes; this is coursework, not a production service.
